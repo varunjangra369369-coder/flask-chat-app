@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Logged in as {{ user }}</h3>
+
+<input id="with" placeholder="chat with username">
+<button onclick="start()">Start Chat</button>
+<br><br>
+
+<input id="msg" placeholder="message">
+<button onclick="send()">Send</button>
+
+<ul id="box"></ul>
+
+<a href="/logout">Logout</a>
+
+<script src="/static/chat.js"></script>
+</body>
+</html>
